@@ -1,4 +1,6 @@
 # 139.me — a decentralized, agent-native local information protocol
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zhulianxing-139me-0c93091c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zhulianxing-139me-0c93091c)
+
 
 [![MCP](https://img.shields.io/badge/MCP-22%20tools-7c5cff)](#mcp-server)
 [![Python](https://img.shields.io/badge/Python-3.9%2B%20%C2%B7%20zero%20dependencies-3776ab)](#quickstart)
