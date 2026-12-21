@@ -1,0 +1,9 @@
+{
+  "comment": "公开钱包地址注册表（只存地址，永远不需要/不保存私钥）。用于结算收款与身份关联展示。",
+  "wallets": [
+    {"label": "binance", "name": "币安钱包", "chain": "tron", "address": "TCAGQ6h3eQu3Sdhg981VE7Hcg9aV1pFRZZ"},
+    {"label": "okx", "name": "OKX 钱包", "chain": "tron", "address": "TUMhg1CqhmZda3ZnX3kRX2LVLZYLLPapZq"},
+    {"label": "bitget", "name": "Bitget 钱包", "chain": "tron", "address": "THqEtsfzHxs2YRZXBtGu3Q4wYDbocMySLJ"},
+    {"label": "bitget-evm", "name": "Bitget 钱包（EVM/Polygon，AMUP 收款与 LP）", "chain": "evm", "address": "0x88B2919d98334efE979a17284B623ff7ef8F1221"}
+  ]
+}
